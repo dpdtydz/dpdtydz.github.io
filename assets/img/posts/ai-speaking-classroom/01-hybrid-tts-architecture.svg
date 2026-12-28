@@ -53,10 +53,10 @@
   <text x="54" y="416" font-size="10.5" fill="#475569">태블릿 마이크 + 보호자 QR 동반 마이크</text>
   <text x="54" y="432" font-size="9.8" fill="#64748b">거실 소음·기기 편차 우회 설계</text>
 
-  <!-- Telemetry Adapter -->
+  <!-- Learning Log Adapter -->
   <rect x="38" y="564" width="246" height="84" rx="10" fill="#ffffff" stroke="#38bdf8" stroke-width="1.4" filter="url(#shadow)" />
   <rect x="38" y="564" width="5" height="84" rx="2" fill="#0284c7" />
-  <text x="54" y="591" font-size="12.5" font-weight="700" fill="#0f172a">Telemetry Adapter</text>
+  <text x="54" y="591" font-size="12.5" font-weight="700" fill="#0f172a">학습 로그 어댑터</text>
   <text x="54" y="611" font-size="10.6" fill="#475569">비차단(Non-blocking) 3초 타임아웃</text>
   <text x="54" y="629" font-size="10.2" font-weight="600" fill="#0369a1">event_uid 멱등성 · 이어하기 스냅샷</text>
 
@@ -122,12 +122,12 @@
   <rect x="668" y="480" width="508" height="192" rx="14" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5" />
   <rect x="668" y="480" width="508" height="38" rx="14" fill="#d1fae5" />
   <rect x="668" y="504" width="508" height="14" fill="#d1fae5" />
-  <text x="682" y="503" font-size="11.5" font-weight="800" fill="#065f46">BACKEND · 전과목 텔레메트리 &amp; 분석 파이프라인</text>
+  <text x="682" y="503" font-size="11.5" font-weight="800" fill="#065f46">BACKEND · 전과목 학습 이력 &amp; 분석 파이프라인</text>
 
   <!-- API -->
   <rect x="684" y="534" width="150" height="120" rx="10" fill="#ffffff" stroke="#34d399" stroke-width="1.4" filter="url(#shadow)" />
   <rect x="684" y="534" width="5" height="120" rx="2" fill="#059669" />
-  <text x="698" y="560" font-size="12" font-weight="700" fill="#0f172a">Telemetry API</text>
+  <text x="698" y="560" font-size="12" font-weight="700" fill="#0f172a">학습 이력 API</text>
   <text x="698" y="580" font-size="10.2" fill="#475569">세션 초기화/복원</text>
   <text x="698" y="596" font-size="10.2" fill="#475569">턴 멱등 적재</text>
   <text x="698" y="612" font-size="10.2" fill="#475569">품질/리포트 조회</text>
@@ -174,10 +174,10 @@
   <rect x="626" y="375" width="46" height="17" rx="8" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1" />
   <text x="649" y="387" text-anchor="middle" font-size="9.2" font-weight="700" fill="#6d28d9">사전배포</text>
 
-  <!-- Telemetry -> Backend API (clean bottom corridor) -->
+  <!-- Learning Event -> Backend API (clean bottom corridor) -->
   <path d="M 284 606 L 680 606" fill="none" stroke="#059669" stroke-width="2.2" marker-end="url(#arr-emerald)" />
   <rect x="348" y="582" width="268" height="48" rx="10" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.3" filter="url(#shadow)" />
-  <text x="482" y="601" text-anchor="middle" font-size="10.8" font-weight="700" fill="#065f46">세션 시작 · 턴 발화 · 완료 텔레메트리</text>
+  <text x="482" y="601" text-anchor="middle" font-size="10.8" font-weight="700" fill="#065f46">세션 시작 · 턴 발화 · 완료 로그 전송</text>
   <text x="482" y="619" text-anchor="middle" font-size="10" fill="#047857">비차단 송신 · 네트워크 재전송 중복 차단</text>
 
   <!-- API -> DB -> Admin -->

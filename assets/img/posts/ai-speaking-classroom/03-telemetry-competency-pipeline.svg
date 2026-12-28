@@ -17,7 +17,7 @@
   <rect x="1" y="1" width="1178" height="558" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
 
   <!-- Header -->
-  <text x="26" y="36" font-size="16.5" font-weight="800" fill="#0f172a">전과목 확장형 텔레메트리 · 품질 자동 처방 · 비서열 5대 역량 파이프라인</text>
+  <text x="26" y="36" font-size="16.5" font-weight="800" fill="#0f172a">전과목 확장형 학습 데이터 · 품질 자동 처방 · 비서열 5대 역량 파이프라인</text>
   <text x="26" y="56" font-size="11.8" fill="#64748b">도메인 경계 준수(역량·오개념 마스터는 CMS 소유, 학습 이력 DB 는 FK 없는 표준 코드만 저장) + event_uid 멱등 적재</text>
   <line x1="22" y1="70" x2="1158" y2="70" stroke="#e2e8f0" stroke-width="1" />
 

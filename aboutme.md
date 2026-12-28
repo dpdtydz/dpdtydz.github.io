@@ -17,7 +17,7 @@ subtitle: 개발하는 이호상, 일상의 이호상.
 ### 개발하는 이호상 🖥️
 - 주력언어는 Java로, Spring · Spring Boot 기반 웹 서비스를 만들고 운영하고 있어요!
 - 에듀테크 기업에서 유아 학습 플랫폼의 백엔드를 맡고 있어요. 운영 어드민 · 학습 API · 게임/영어 학습 서버까지 WAS 4개를 설계부터 배포까지 책임집니다 🎓
-- 요즘은 AI 말하기 교실 POC(하이브리드 캐릭터 TTS · 오디오 직렬화 · 전과목 텔레메트리 · 품질 대시보드) 설계와 함께, 서킷브레이커 장애 격리 · Java CVE 실측 대응 · 운영 대시보드 재편처럼 서비스 신뢰도를 높이는 일에 집중하고 있어요
+- 요즘은 AI 말하기 교실 POC(하이브리드 캐릭터 TTS · 오디오 직렬화 · 전과목 학습 데이터 수집 · 품질 대시보드) 설계와 함께, 서킷브레이커 장애 격리 · Java CVE 실측 대응 · 운영 대시보드 재편처럼 서비스 신뢰도를 높이는 일에 집중하고 있어요
 - 장애가 나면 코드 · 로그 · 데이터로 세 번 확인하고, 같은 문제가 다시 안 생기게 구조로 막는 걸 좋아합니다
 - 퇴근 후에는 React · TypeScript · Gemini AI로 개인 프로젝트를 만들고 있어요!
 
@@ -51,7 +51,7 @@ Me, a developer who wants to conquer every burger in the world! From In-N-Out to
 ### Developer Hosang 🖥️
 - My main language is Java, and I build and run web services with Spring and Spring Boot!
 - At an EdTech company, I own the backend of an early-childhood learning platform — four WAS instances from the admin console and learning API to game/English learning servers, from design to deployment 🎓
-- Lately I've been focused on designing an early-childhood AI speaking classroom POC (hybrid character TTS, audio serialization, cross-subject telemetry, and quality dashboards), alongside service resilience work like circuit-breaker isolation, Java CVE triage, and admin dashboard consolidation
+- Lately I've been focused on designing an early-childhood AI speaking classroom POC (hybrid character TTS, audio serialization, cross-subject learning event pipeline, and quality dashboards), alongside service resilience work like circuit-breaker isolation, Java CVE triage, and admin dashboard consolidation
 - When something breaks, I verify the cause three ways — code, logs, and data — and fix the structure so it doesn't happen again
 - After work, I build side projects with React, TypeScript, and Gemini AI!
 
