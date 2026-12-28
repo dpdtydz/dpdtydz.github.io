@@ -1,3 +1,21 @@
+- url: /2026-12-28-ai-speaking-classroom-architecture/
+  variant: structure
+  topic: AI · 음성 · 아키텍처
+- url: /2026-11-19-iframe-scrollbar/
+  variant: structure
+  topic: 프론트엔드 · 스크롤
+- url: /2026-11-18-java-cve-triage/
+  variant: security
+  topic: 보안 · Java CVE
+- url: /2026-10-27-dashboard-consolidation/
+  variant: metrics
+  topic: 대시보드 · 정보구조
+- url: /2026-10-21-waf-body-size-403/
+  variant: security
+  topic: WAF · 네트워크
+- url: /2026-10-20-shared-circuit-breaker/
+  variant: resilience
+  topic: 장애 격리 · 서킷브레이커
 - url: /2026-10-14-metric-denominator/
   variant: metrics
   topic: 데이터 · 지표 정의

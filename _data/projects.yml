@@ -1,3 +1,31 @@
+- id: ai-classroom
+  title: AI 말하기 교실 E2E POC
+  result: "85%"
+  result_label: TTS GPU 부하 절감
+  description: 4~6세 유아가 캐릭터에게 개념을 설명하는 AI 말하기 교실의 플레이어·음성 파이프라인·전과목 텔레메트리·어드민 품질 대시보드를 끝까지 설계·구현. 고정 대사 사전합성 + Whisper 자모 검수, Text===Audio 오디오 직렬화, QR 동반 마이크, 비서열 5대 역량 리포트까지 구축했습니다.
+  outcome: 하이브리드 TTS · 229 테스트
+  article_url: /2026-12-28-ai-speaking-classroom-architecture/
+- id: circuit-breaker
+  title: 공유 서킷브레이커 장애 격리
+  result: "1→4"
+  result_label: 장애 격리 단위 분리
+  description: 외부 API 한 곳의 일시 오류가 공용 서킷브레이커를 열어 무관한 3개 연동까지 동반 차단되던 폭발 반경을 클라이언트별 독립 서킷과 적정 윈도우 설정으로 분리해 차단했습니다.
+  outcome: 폭발 반경 1/4 축소
+  article_url: /2026-10-20-shared-circuit-breaker/
+- id: dashboard-ux
+  title: 어드민 대시보드 정보구조 재편
+  result: "7→4"
+  result_label: 대시보드 메뉴 통합
+  description: 기능별로 흩어져 중복 지표가 3곳에 겹치던 운영 대시보드를 '보는 대상' 기준 4개 메뉴와 탭 구조로 재편. 집계 로직은 손대지 않고 위치만 옮겨 무오차 검증과 즉시 롤백이 가능한 리팩터링을 마쳤습니다.
+  outcome: 중복 지표 3건 제거
+  article_url: /2026-10-27-dashboard-consolidation/
+- id: cve-triage
+  title: Java CVE 실측 판정·JRE 패치
+  result: "4"
+  result_label: 운영 WAS 실측 패치
+  description: 보안 공지 시 빌드 설정이 아닌 운영 프로세스의 실행 JRE를 전수 실측하고, 벤더·빌드 변형(-perf)·미사용 컴포넌트를 걸러 꼭 필요한 취약점만 안전하게 패치하는 기준을 세웠습니다.
+  outcome: 과잉 대응 제거 · 패치 표준화
+  article_url: /2026-11-18-java-cve-triage/
 - id: server
   title: 학습 서버 독립 분리
   result: 40+
