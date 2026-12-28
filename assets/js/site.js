@@ -61,4 +61,95 @@
       toc.open = window.matchMedia('(min-width: 1000px)').matches;
     }
   }
+  if (content) {
+    const zoomables = [...content.querySelectorAll('img')].filter(img => !img.closest('a'));
+    if (zoomables.length > 0) {
+      const overlay = document.createElement('div');
+      overlay.className = 'img-lightbox';
+      overlay.hidden = true;
+      overlay.setAttribute('role', 'dialog');
+      overlay.setAttribute('aria-modal', 'true');
+      overlay.setAttribute('aria-label', '이미지 확대 보기');
+      overlay.innerHTML =
+        '<div class="img-lightbox-bar">' +
+          '<span class="img-lightbox-caption" id="img-lightbox-caption"></span>' +
+          '<div class="img-lightbox-actions">' +
+            '<button type="button" class="img-lightbox-btn" data-action="zoom">원본 확대</button>' +
+            '<a class="img-lightbox-btn" data-action="raw" target="_blank" rel="noopener noreferrer">새 탭</a>' +
+            '<button type="button" class="img-lightbox-btn" data-action="close" aria-label="닫기">닫기 (ESC)</button>' +
+          '</div>' +
+        '</div>' +
+        '<div class="img-lightbox-stage"><img class="img-lightbox-img" alt=""></div>';
+      document.body.append(overlay);
+
+      const stage = overlay.querySelector('.img-lightbox-stage');
+      const viewImg = overlay.querySelector('.img-lightbox-img');
+      const captionEl = overlay.querySelector('#img-lightbox-caption');
+      const zoomBtn = overlay.querySelector('[data-action="zoom"]');
+      const rawLink = overlay.querySelector('[data-action="raw"]');
+      const closeBtn = overlay.querySelector('[data-action="close"]');
+      let activeIndex = -1;
+      let zoomed = false;
+      let triggerEl = null;
+
+      const setZoom = (next) => {
+        zoomed = next;
+        overlay.classList.toggle('is-zoomed', zoomed);
+        zoomBtn.textContent = zoomed ? '화면에 맞추기' : '원본 확대';
+        if (!zoomed) { stage.scrollTop = 0; stage.scrollLeft = 0; }
+      };
+
+      const render = (index) => {
+        activeIndex = (index + zoomables.length) % zoomables.length;
+        const target = zoomables[activeIndex];
+        const src = target.currentSrc || target.getAttribute('src') || '';
+        const alt = target.getAttribute('alt') || '확대 이미지';
+        viewImg.src = src;
+        viewImg.alt = alt;
+        rawLink.href = src;
+        captionEl.textContent = zoomables.length > 1 ? `${alt} (${activeIndex + 1} / ${zoomables.length})` : alt;
+        setZoom(false);
+      };
+
+      const open = (index, trigger) => {
+        triggerEl = trigger;
+        render(index);
+        overlay.hidden = false;
+        document.documentElement.classList.add('lightbox-open');
+        closeBtn.focus();
+      };
+
+      const close = () => {
+        if (overlay.hidden) return;
+        overlay.hidden = true;
+        document.documentElement.classList.remove('lightbox-open');
+        setZoom(false);
+        if (triggerEl && typeof triggerEl.focus === 'function') triggerEl.focus();
+      };
+
+      zoomables.forEach((img, index) => {
+        img.classList.add('is-zoomable');
+        img.tabIndex = 0;
+        if (!img.title) img.title = '클릭하여 확대 보기';
+        img.addEventListener('click', () => open(index, img));
+        img.addEventListener('keydown', (event) => {
+          if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            open(index, img);
+          }
+        });
+      });
+
+      zoomBtn.addEventListener('click', () => setZoom(!zoomed));
+      viewImg.addEventListener('click', (event) => { event.stopPropagation(); setZoom(!zoomed); });
+      closeBtn.addEventListener('click', close);
+      stage.addEventListener('click', (event) => { if (event.target === stage) close(); });
+      document.addEventListener('keydown', (event) => {
+        if (overlay.hidden) return;
+        if (event.key === 'Escape') close();
+        else if (event.key === 'ArrowRight' && zoomables.length > 1) render(activeIndex + 1);
+        else if (event.key === 'ArrowLeft' && zoomables.length > 1) render(activeIndex - 1);
+      });
+    }
+  }
 })();
