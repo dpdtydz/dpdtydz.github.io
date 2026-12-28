@@ -2,7 +2,7 @@
   title: AI 말하기 교실 E2E POC
   result: "85%"
   result_label: TTS GPU 부하 절감
-  description: 4~6세 유아가 캐릭터에게 개념을 설명하는 AI 말하기 교실의 플레이어·음성 파이프라인·전과목 학습 이력 수집·어드민 품질 대시보드를 끝까지 설계·구현. 고정 대사 사전합성 + Whisper 자모 검수, Text===Audio 오디오 직렬화, QR 동반 마이크, 비서열 5대 역량 리포트까지 구축했습니다.
+  description: 4~6세 유아가 캐릭터에게 개념을 설명하는 AI 말하기 교실의 플레이어·음성 파이프라인·확장형 학습 이력 수집·어드민 품질 대시보드를 끝까지 설계·구현. 고정 대사 사전합성 + Whisper 자모 검수, Text===Audio 오디오 직렬화, QR 동반 마이크, 비서열 5대 역량 리포트까지 구축했습니다.
   outcome: 하이브리드 TTS · 229 테스트
   article_url: /2026-12-28-ai-speaking-classroom-architecture/
 - id: circuit-breaker

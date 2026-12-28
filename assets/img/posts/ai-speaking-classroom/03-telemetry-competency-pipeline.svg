@@ -17,13 +17,13 @@
   <rect x="1" y="1" width="1178" height="558" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
 
   <!-- Header -->
-  <text x="26" y="36" font-size="16.5" font-weight="800" fill="#0f172a">전과목 확장형 학습 데이터 · 품질 자동 처방 · 비서열 5대 역량 파이프라인</text>
+  <text x="26" y="36" font-size="16.5" font-weight="800" fill="#0f172a">확장형 학습 데이터 · 품질 자동 처방 · 비서열 5대 역량 파이프라인</text>
   <text x="26" y="56" font-size="11.8" fill="#64748b">도메인 경계 준수(역량·오개념 마스터는 CMS 소유, 학습 이력 DB 는 FK 없는 표준 코드만 저장) + event_uid 멱등 적재</text>
   <line x1="22" y1="70" x2="1158" y2="70" stroke="#e2e8f0" stroke-width="1" />
 
   <!-- Col 1: OLTP -->
   <rect x="24" y="88" width="330" height="444" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4" />
-  <text x="40" y="114" font-size="12" font-weight="800" fill="#1e40af">① 실시간 원장 (OLTP · 과목 무관)</text>
+  <text x="40" y="114" font-size="12" font-weight="800" fill="#1e40af">① 실시간 원장 (OLTP · 확장형 스키마)</text>
 
   <rect x="40" y="130" width="298" height="162" rx="10" fill="#ffffff" stroke="#3b82f6" stroke-width="1.4" filter="url(#tShadow)" />
   <rect x="40" y="130" width="298" height="30" rx="10" fill="#2563eb" />
@@ -83,7 +83,7 @@
 
   <rect x="822" y="130" width="318" height="190" rx="10" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.4" filter="url(#tShadow)" />
   <rect x="822" y="130" width="318" height="28" rx="10" fill="#7c3aed" />
-  <text x="838" y="148" font-size="11.5" font-weight="700" fill="#ffffff">전과목 공통 5대 역량 정규화 (내부 산출)</text>
+  <text x="838" y="148" font-size="11.5" font-weight="700" fill="#ffffff">확장 가능한 공통 5대 역량 정규화 (내부 산출)</text>
   <text x="838" y="177" font-size="10.8" fill="#334155"><tspan font-weight="700" fill="#6d28d9">① 개념 이해력</tspan>  독립 해결률 (인식 잡음 제외)</text>
   <text x="838" y="198" font-size="10.8" fill="#334155"><tspan font-weight="700" fill="#6d28d9">② 이유 설명력</tspan>  근거 발화율(70%) + 역량 폭(30%)</text>
   <text x="838" y="219" font-size="10.8" fill="#334155"><tspan font-weight="700" fill="#6d28d9">③ 자기 수정력</tspan>  초기 오개념 후 스스로 고친 비율</text>
